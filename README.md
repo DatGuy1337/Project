@@ -9,3 +9,4 @@ calculate_average->	Calculates the mean value of the score list.
 find_highest->	Identifies the maximum score.
 find_lowest->	Identifies the minimum score.
 get_score_summary->	Returns a dictionary containing all the above metrics.
+This has been fully done by Afnan Islam, me, under Dreamers Academy
