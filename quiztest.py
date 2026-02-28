@@ -1,5 +1,5 @@
 import unittest
-from project.quiz import calculate_total, calculate_average, find_highest, find_lowest
+from quiz import calculate_total, calculate_average, find_highest, find_lowest
 
 class TestQuizScorer(unittest.TestCase):
 
